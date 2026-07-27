@@ -1,0 +1,8 @@
+{
+  "en-US":
+  {
+    "building-variant.quarter-analyzer.title": "Quarter Analyzer",
+    "building-variant.quarter-analyzer.description": "<gl>Extract</gl> info of <gl>top left</gl> corner."
+  }
+
+}

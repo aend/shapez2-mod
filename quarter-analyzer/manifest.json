@@ -1,0 +1,21 @@
+{
+  "Version": "0.1.0",
+  "Title": "Quarter Analyzer",
+  "Description": "Extract info to of top left corner.",
+  "Author": "AEnd",
+  "SavedModVersionCompabilityRangeWithSelf": "<1.1.0",
+  "GameVersionSupportRange": "*",
+  "AffectsSaveGames": false,
+  "DisablesAchievements": false,
+  "Conflicts": [],
+  "Assemblies": [
+    "QuarterAnalyzer.dll"
+  ],
+  "Dependencies": [
+    {
+      "ModId": "steam:3542611357",
+      "ModTitle": "Shapez Shifter",
+      "Version": "1.1.*"
+    }
+  ]
+}

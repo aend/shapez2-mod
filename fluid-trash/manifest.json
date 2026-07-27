@@ -1,0 +1,21 @@
+{
+  "Version": "0.1.0",
+  "Title": "Fluid Trash",
+  "Description": "Extract info from a pipe.",
+  "Author": "AEnd",
+  "SavedModVersionCompabilityRangeWithSelf": "<1.1.0",
+  "GameVersionSupportRange": "*",
+  "AffectsSaveGames": false,
+  "DisablesAchievements": false,
+  "Conflicts": [],
+  "Assemblies": [
+    "FluidTrash.dll"
+  ],
+  "Dependencies": [
+    {
+      "ModId": "steam:3542611357",
+      "ModTitle": "Shapez Shifter",
+      "Version": "1.1.*"
+    }
+  ]
+}

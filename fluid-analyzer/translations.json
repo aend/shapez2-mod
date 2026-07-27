@@ -1,0 +1,8 @@
+{
+  "en-US":
+  {
+    "building-variant.fluid-analyzer.title": "Fluid Analyzer",
+    "building-variant.fluid-analyzer.description": "<gl>Extract</gl> info from <gl>pipe</gl>."
+  }
+
+}
