@@ -44,8 +44,8 @@ public partial class FluidAnalyzerMod : IMod
             .AutoConnected();
 
         IBuildingConnectorData connectorData = BuildingConnectors.SingleTile()
-            .AddFluidInput(FluidConnectorConfig.CustomInput(TileDirection.South ))// top
-            .AddWireOutput(WireConnectorConfig.CustomOutput(TileDirection.North ))// bottom
+            .AddFluidInput(FluidConnectorConfig.CustomInput(TileDirection.East ))
+            .AddWireOutput(WireConnectorConfig.CustomOutput(TileDirection.West ))
             .Build();
 
         IBuildingBuilder blding = Building.Create(definitionId)
